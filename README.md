@@ -34,9 +34,9 @@ Multi-lead cardiac recordings require high sampling rates, creating storage and 
 
 ### Reconstructed Waveforms
 
-[result_X_Comp_reconstructed.png]
-[result_Y_comp_reconsturcted.png]
-[result_Z_comp_reconstructed.png]
+![result_X_Comp_reconstructed.png](result_X_Comp_reconstructed.png)
+![result_Y_comp_reconsturcted.png](result_Y_comp_reconsturcted.png)
+![result_Z_comp_reconstructed.png](result_Z_comp_reconstructed.png)
 
 ## Tech Stack
 
